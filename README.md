@@ -134,6 +134,9 @@ https://www.linkedin.com/in/nuthanakalva-dinesh-reddy-a0b4
 📧 Email:
 [ndineshreddy1428@gmail.com](mailto:ndineshreddy1428@gmail.com)
 
+🔗 Portfolio Website:
+https://ndineshreddy-portfolio.netlify.app/
+
 📍 Location:
 Chennai, India
 
